@@ -15,7 +15,7 @@
 
 ## 서비스 소개
 <a href="https://camnect.site">
-  <img width="3618" height="3372" alt="camnect-service-guide-final" src="https://github.com/user-attachments/assets/af22dcea-2144-4cde-974d-1a0ea4eaeec3" />
+  <img width="3618" height="3372" alt="CamNecT 건국대 동문 커뮤니티 서비스 및 주요 기능 소개" src="https://github.com/user-attachments/assets/af22dcea-2144-4cde-974d-1a0ea4eaeec3" />
 </a>
 
 ## 주요 기능
