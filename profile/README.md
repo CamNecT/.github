@@ -6,8 +6,9 @@
 >
 > 캠넥트는 학교 인증을 마친 **건국대 재학생·휴학생·졸업생**이 관심사가 비슷한 동문을 만나고, 커피챗으로 경험을 나누며, 공모전이나 스터디에 함께할 팀을 꾸릴 수 있는 모바일 웹앱입니다.
 
-- **[캠넥트 시작하기](https://camnect.site/)**
-- **[공식 인스타그램](https://www.instagram.com/camnect_official/)**
+<a href="https://camnect.site/"><img src="./assets/camnect-link-badge.png" width="150" alt="캠넥트 시작하기" /></a>
+&nbsp;
+<a href="https://www.instagram.com/camnect_official/"><img src="./assets/instagram-link-badge.png" width="150" alt="공식 인스타그램" /></a>
 
 <!-- <a href="https://camnect.site">
   <img width="1920" height="1080" alt="캠넥트 홈과 마이페이지를 소개하는 프로젝트 배너" src="https://github.com/user-attachments/assets/21943447-b381-4c42-ac35-7b8bfb93a7fe" />
