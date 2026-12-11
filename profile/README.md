@@ -10,14 +10,22 @@
 &nbsp;
 <a href="https://www.instagram.com/camnect_official/"><img src="./assets/instagram-link-badge.png" width="150" alt="공식 인스타그램" /></a>
 
-<!-- <a href="https://camnect.site">
-  <img width="1920" height="1080" alt="캠넥트 홈과 마이페이지를 소개하는 프로젝트 배너" src="https://github.com/user-attachments/assets/21943447-b381-4c42-ac35-7b8bfb93a7fe" />
-</a> -->
-
-## 서비스 소개
 <a href="https://camnect.site">
-  <img width="3618" height="3372" alt="CamNecT 건국대 동문 커뮤니티 서비스 및 주요 기능 소개" src="https://github.com/user-attachments/assets/af22dcea-2144-4cde-974d-1a0ea4eaeec3" />
-</a>
+  <img width="1920" height="1080" alt="download" src="https://github.com/user-attachments/assets/983c4df3-acb0-415f-ad9d-2cc0d93e9bda" />
+
+</a> 
+
+## 이렇게 시작해 보세요
+
+> **가입 전, 정보글부터 둘러보세요.** 로그인 없이 커뮤니티의 공개 정보글을 읽을 수 있어요.
+> 
+> GitHub 학생 혜택, AI 디자인 도구, 프로젝트에 활용할 개발 팁처럼 동문들이 정리한 정보를 살펴보세요. [커뮤니티 정보글 둘러보기](https://camnect.site/community?tab=info)
+
+1. **학교 인증** — 가입 이메일을 인증하고 학적 자료를 제출하세요. 학교 인증이 승인되면 서비스를 이용할 수 있습니다.
+2. **프로필 설정** — 관심 태그와 자기소개를 채우고, 공유하고 싶은 프로젝트가 있다면 포트폴리오에 추가하세요.
+3. **동문과 연결** — 추천 동문을 보거나 이름·태그로 검색하세요. 관심 있는 동문을 팔로우하고, 나누고 싶은 주제가 있다면 커피챗을 요청하세요.
+4. **질문하거나 팀 꾸리기** — 커뮤니티에서 질문과 답변을 남기고, 공모전·스터디 모집 글에 지원하거나 직접 팀원을 모집하세요.
+5. **홈 알림 확인** — 커피챗 요청, 팀원 모집 결과, 댓글을 확인하고 대화를 이어가세요. 포인트샵에서 적립 내역과 기프티콘을 확인할 수 있습니다.
 
 ## 주요 기능
 
